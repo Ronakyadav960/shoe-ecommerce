@@ -1,0 +1,42 @@
+/* Navbar.css */
+
+.navbar {
+  background-color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  position: relative;
+  aspect-ratio: 36/9;
+}
+
+.navbar-logo {
+  width: 90%;
+  height: 20%;
+}
+
+.navbar-links {
+  list-style: none;
+  display:flex;
+  gap: 1.5rem;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.navbar-links li a:hover {
+  color: #ec4899;
+}
+
+.navbar-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.5rem;
+}
